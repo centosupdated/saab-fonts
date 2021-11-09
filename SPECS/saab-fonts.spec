@@ -3,8 +3,8 @@
 
 Name:        %{fontname}-fonts
 Version:     0.91
-Release:     16%{?dist}
-Summary:     Free Punjabi Unicode OpenType Font
+Release:     18%{?dist}
+Summary:     Free Punjabi Unicode OpenType Serif Font
 
 Group:       User Interface/X
 
@@ -20,8 +20,8 @@ BuildRequires: fontpackages-devel
 Requires:    fontpackages-filesystem
 
 %description 
-This package provides a free OpenType Punjabi (Gurmukhi) font. 
-Developed by Bhupinder Singh
+This package provides a free OpenType Punjabi (Gurmukhi) Serif font.
+Developed by Bhupinder Singh.
 
 
 %prep
@@ -47,6 +47,12 @@ ln -s %{_fontconfig_templatedir}/%{fontconf} \
 %doc License_font_exception.txt
 
 %changelog
+* Sat Aug 07 2021 Parag Nemade <pnemade AT redhat DOT com> - 0.91-18
+- Resolves:rhbz#1990809 - Typo in the fontconfig file
+
+* Mon Nov 18 2019 Parag Nemade <pnemade AT redhat DOT com> - 0.91-17
+- Resolves:rh#1682210 - Added CI tests
+
 * Fri Feb 09 2018 Fedora Release Engineering <releng@fedoraproject.org> - 0.91-16
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_28_Mass_Rebuild
 
